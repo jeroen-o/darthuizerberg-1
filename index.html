@@ -980,8 +980,8 @@
     object-fit: contain;
   }
   .tenant-logo img.logo-wide { max-width: 280px; }
-  .tenant-logo:has(img.logo-wide) { height: 84px; }
-  @media (max-width: 760px) { .tenant-logo:has(img.logo-wide) { height: 64px; } .tenant-logo img.logo-wide { max-width: 200px; } }
+  .tenant-logo img.logo-wide { max-height: none; height: auto; }
+  @media (max-width: 760px) { .tenant-logo img.logo-wide { max-width: 200px; } }
   .tenant-wordmark { font-family: 'Fraunces', serif; font-style: italic; font-weight: 500; font-size: 30px; color: var(--navy); letter-spacing: -0.01em; }
   .tenant-name {
     font-family: 'Fraunces', serif;
