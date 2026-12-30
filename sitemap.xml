@@ -4,7 +4,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.darthuizerberg1.nl/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://www.darthuizerberg1.nl/"/>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://www.darthuizerberg1.nl/te-huur-kantoorruimte-en-parkeerplaatsen-bij-station-schothorst/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.darthuizerberg1.nl/kantoorruimte-te-huur-in-amersfoort-vathorst/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -37,8 +37,92 @@
   </url>
   <url>
     <loc>https://www.darthuizerberg1.nl/parkeerplaats-te-huur-amersfoort-vathorst-zielhorst/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/bedrijven-vathorst-amersfoort/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/kapper-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/permanente-make-up-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/zorgverlening-vathorst-amersfoort/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/mediation-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/hypotheekadviseur-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/logopedie-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/makelaar-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/klusbedrijf-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/schilder-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/tuinman-vathorst/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/uitvaart-ondernemer-vathorst-amersfoort/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/wensgesprek-uitvaartwensen-vathorst-amersfoort/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.darthuizerberg1.nl/nagelstudio-vathorst-amersfoort/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
